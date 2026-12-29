@@ -1,0 +1,5 @@
+/.gatekit/
+/target/
+/dist/
+/site/target/
+/site/public/

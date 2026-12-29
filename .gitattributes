@@ -1,0 +1,6 @@
+LICENSE -text -whitespace
+*.avif binary
+*.webm binary
+*.opus binary
+site/** text eol=lf
+THIRD_PARTY.md -text -whitespace

@@ -1,0 +1,30 @@
+# GatePatch catalog dependencies
+
+- [bumpalo 3.20.4](https://crates.io/crates/bumpalo/3.20.4) — MIT OR Apache-2.0
+- [cfg-if 1.0.5](https://crates.io/crates/cfg-if/1.0.5) — MIT OR Apache-2.0
+- [futures-core 0.3.34](https://crates.io/crates/futures-core/0.3.34) — MIT OR Apache-2.0
+- [futures-task 0.3.34](https://crates.io/crates/futures-task/0.3.34) — MIT OR Apache-2.0
+- [futures-util 0.3.34](https://crates.io/crates/futures-util/0.3.34) — MIT OR Apache-2.0
+- [itoa 1.0.19](https://crates.io/crates/itoa/1.0.19) — MIT OR Apache-2.0
+- [js-sys 0.3.107](https://crates.io/crates/js-sys/0.3.107) — MIT OR Apache-2.0
+- [memchr 2.8.4](https://crates.io/crates/memchr/2.8.4) — Unlicense OR MIT
+- [pin-project-lite 0.2.19](https://crates.io/crates/pin-project-lite/0.2.19) — Apache-2.0 OR MIT
+- [proc-macro2 1.0.112](https://crates.io/crates/proc-macro2/1.0.112) — MIT OR Apache-2.0
+- [quote 1.0.47](https://crates.io/crates/quote/1.0.47) — MIT OR Apache-2.0
+- [rustversion 1.0.23](https://crates.io/crates/rustversion/1.0.23) — MIT OR Apache-2.0
+- [serde 1.0.230](https://crates.io/crates/serde/1.0.230) — MIT OR Apache-2.0
+- [serde_core 1.0.230](https://crates.io/crates/serde_core/1.0.230) — MIT OR Apache-2.0
+- [serde_derive 1.0.230](https://crates.io/crates/serde_derive/1.0.230) — MIT OR Apache-2.0
+- [serde_json 1.0.157](https://crates.io/crates/serde_json/1.0.157) — MIT OR Apache-2.0
+- [slab 0.4.12](https://crates.io/crates/slab/0.4.12) — MIT
+- [syn 3.0.10](https://crates.io/crates/syn/3.0.10) — MIT OR Apache-2.0
+- [unicode-ident 1.0.27](https://crates.io/crates/unicode-ident/1.0.27) — (MIT OR Apache-2.0) AND Unicode-3.0
+- [wasm-bindgen 0.2.130](https://crates.io/crates/wasm-bindgen/0.2.130) — MIT OR Apache-2.0
+- [wasm-bindgen-cli-support 0.2.130](https://crates.io/crates/wasm-bindgen-cli-support/0.2.130) — MIT OR Apache-2.0
+- [wasm-bindgen-futures 0.4.80](https://crates.io/crates/wasm-bindgen-futures/0.4.80) — MIT OR Apache-2.0
+- [wasm-bindgen-macro 0.2.130](https://crates.io/crates/wasm-bindgen-macro/0.2.130) — MIT OR Apache-2.0
+- [wasm-bindgen-macro-support 0.2.130](https://crates.io/crates/wasm-bindgen-macro-support/0.2.130) — MIT OR Apache-2.0
+- [wasm-bindgen-shared 0.2.130](https://crates.io/crates/wasm-bindgen-shared/0.2.130) — MIT OR Apache-2.0
+- [web-sys 0.3.107](https://crates.io/crates/web-sys/0.3.107) — MIT OR Apache-2.0
+- [zmij 1.0.23](https://crates.io/crates/zmij/1.0.23) — MIT
+- [Rust standard library 1.100.1](https://doc.rust-lang.org/1.100.1/std/) — MIT OR Apache-2.0 with component exceptions
